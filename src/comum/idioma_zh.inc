@@ -2057,3 +2057,7 @@
 { L"Todos os monitores", L"所有显示器" },
 { L"Armazenamento na Nuvem", L"云存储" },
 { L"Locais Remotos", L"远程位置" },
+{ L"Adicionar ao Launchpad", L"添加到启动台" },
+{ L"Adicionado ao Launchpad", L"已添加到启动台" },
+{ L"Já está no Launchpad", L"已在启动台中" },
+{ L"Remover do Launchpad", L"从启动台移除" },
